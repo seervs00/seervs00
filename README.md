@@ -80,8 +80,6 @@ I am a **Full Stack Developer** and **Aspiring AI Engineer** completing my B.Tec
   <img src="https://img.shields.io/badge/GRU-374151?style=for-the-badge" alt="Gated Recurrent Unit" />
 </p>
 
-**Current learning focus:** applying machine learning, deep learning, and NLP concepts to practical AI engineering projects.
-
 ### Developer Tools & Deployment
 
 <p>
@@ -91,17 +89,32 @@ I am a **Full Stack Developer** and **Aspiring AI Engineer** completing my B.Tec
   <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
 </p>
 
+## Freelance Experience
+
+### Frontend Developer — Groomees
+
+- Developed responsive customer-facing interfaces using React, JavaScript, and Tailwind CSS.
+- Built reusable UI components for services, products, cart, checkout, bookings, and orders, including infinite scrolling.
+- Integrated REST APIs using Swagger documentation and implemented serviceability checks for pincodes.
+- Translated Figma designs into production-ready interfaces and supported deployment on Vercel.
+
+### Frontend Developer — Sports Studio
+
+- Engineered a real-time sports analytics platform with a live scoring interface.
+- Built responsive frontend experiences using Next.js and TypeScript with Cloudinary integration for image handling.
+- Implemented scorer logic and live score APIs to support real-time updates.
+
 ## Featured Projects
 
 | Project | Description |
 | --- | --- |
-| **Hotel Booking Web Application** | Full-stack hotel booking platform with room availability, booking management, and payment workflows. |
-| **Peer-to-Peer College Networking Platform** | College networking platform with real-time chat, post feeds, media sharing, presence status, and read receipts. |
+| **[Hotel Booking Web Application](https://bookease-two.vercel.app/)** | Full-stack hotel booking platform with room availability, booking management, and payment workflows. |
+| **[Peer-to-Peer College Networking Platform](https://p2p-com.vercel.app/login)** | College networking platform with real-time chat, post feeds, media sharing, presence status, and read receipts. |
 | **Sports Studio** | Real-time sports scoreboard and streaming platform. |
 | **Next Word Prediction using Deep Learning** | Deep-learning project for predicting the next word in a text sequence. |
 | **MNIST Image Classification using CNN** | CNN-based handwritten digit classification project using the MNIST dataset. |
 
-> Project repository and demo links will be added as they become available.
+> Additional project repository and demo links will be added as they become available.
 
 ## GitHub Statistics
 
@@ -140,4 +153,3 @@ I am a **Full Stack Developer** and **Aspiring AI Engineer** completing my B.Tec
 ### Thanks for visiting my profile.
 
 </div>
-
