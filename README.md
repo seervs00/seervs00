@@ -20,7 +20,7 @@ Building reliable web products today and developing deeper expertise in AI engin
 
 ## About Me
 
-I am a **Full Stack Developer** and **Aspiring AI Engineer** pursuing a B.Tech in Computer Science and Engineering at **IIIT Bhagalpur**. I enjoy building polished, scalable web applications and exploring machine learning, deep learning, and NLP through practical projects.
+I am a **Full Stack Developer** and **Aspiring AI Engineer** completeing a B.Tech in Computer Science and Engineering at **IIIT Bhagalpur**. I enjoy building polished, scalable web applications and exploring machine learning, deep learning, and NLP through practical projects.
 
 - Focused on full-stack product development with React, Next.js, Node.js, and modern databases
 - Building toward AI engineering through work with ML/DL libraries and neural-network architectures
