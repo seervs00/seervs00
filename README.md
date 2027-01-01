@@ -15,6 +15,8 @@ Building reliable web products today and developing deeper expertise in AI engin
   &nbsp;•&nbsp;
   <a href="https://codolio.com/profile/seervis">Codolio</a>
   &nbsp;•&nbsp;
+  <a href="https://leetcode.com/u/MAHENDRASEERVI/">LeetCode</a>
+  &nbsp;•&nbsp;
   <a href="mailto:mahendras00b@gmail.com">Email</a>
 </p>
 
@@ -131,10 +133,11 @@ I am a **Full Stack Developer** and **Aspiring AI Engineer** completing my B.Tec
 - GitHub: [github.com/seervs00](https://github.com/seervs00)
 - Codolio: [codolio.com/profile/seervis](https://codolio.com/profile/seervis)
 - Email: [mahendras00b@gmail.com](mailto:mahendras00b@gmail.com)
-- LeetCode: **Add your profile URL here**
+- LeetCode: [leetcode.com/u/MAHENDRASEERVI](https://leetcode.com/u/MAHENDRASEERVI/)
 
 <div align="center">
 
 ### Thanks for visiting my profile.
 
 </div>
+
