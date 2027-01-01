@@ -13,6 +13,8 @@ Building reliable web products today and developing deeper expertise in AI engin
   &nbsp;•&nbsp;
   <a href="https://github.com/seervs00">GitHub</a>
   &nbsp;•&nbsp;
+  <a href="https://codolio.com/profile/seervis">Codolio</a>
+  &nbsp;•&nbsp;
   <a href="mailto:mahendras00b@gmail.com">Email</a>
 </p>
 
@@ -20,7 +22,7 @@ Building reliable web products today and developing deeper expertise in AI engin
 
 ## About Me
 
-I am a **Full Stack Developer** and **Aspiring AI Engineer** completeing a B.Tech in Computer Science and Engineering at **IIIT Bhagalpur**. I enjoy building polished, scalable web applications and exploring machine learning, deep learning, and NLP through practical projects.
+I am a **Full Stack Developer** and **Aspiring AI Engineer** completing my B.Tech in Computer Science and Engineering at **IIIT Bhagalpur**. I enjoy building polished, scalable web applications and exploring machine learning, deep learning, and NLP through practical projects.
 
 - Focused on full-stack product development with React, Next.js, Node.js, and modern databases
 - Building toward AI engineering through work with ML/DL libraries and neural-network architectures
@@ -91,7 +93,8 @@ I am a **Full Stack Developer** and **Aspiring AI Engineer** completeing a B.Tec
 
 | Project | Description |
 | --- | --- |
-| **Loan and Girvi Management System** | Full-stack management system focused on loan and girvi workflows. |
+| **Hotel Booking Web Application** | Full-stack hotel booking platform with room availability, booking management, and payment workflows. |
+| **Peer-to-Peer College Networking Platform** | College networking platform with real-time chat, post feeds, media sharing, presence status, and read receipts. |
 | **Sports Studio** | Real-time sports scoreboard and streaming platform. |
 | **Next Word Prediction using Deep Learning** | Deep-learning project for predicting the next word in a text sequence. |
 | **MNIST Image Classification using CNN** | CNN-based handwritten digit classification project using the MNIST dataset. |
@@ -102,14 +105,14 @@ I am a **Full Stack Developer** and **Aspiring AI Engineer** completeing a B.Tec
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=seervs00&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true&count_private=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=seervs00&show_icons=true&hide_border=true&theme=default&include_all_commits=true&count_private=true" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=seervs00&show_icons=true&hide_border=true&theme=default&include_all_commits=true&count_private=true" alt="Mahendra's GitHub statistics" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=seervs00&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=seervs00&theme=default" />
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=seervs00&theme=default" alt="Mahendra's GitHub statistics" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=seervs00&layout=compact&hide_border=true&theme=github_dark&langs_count=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=seervs00&layout=compact&hide_border=true&theme=default&langs_count=8" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seervs00&layout=compact&hide_border=true&theme=default&langs_count=8" alt="Most used programming languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=seervs00&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=seervs00&theme=default" />
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=seervs00&theme=default" alt="Programming languages used across repositories" />
   </picture>
 </div>
 
@@ -126,6 +129,7 @@ I am a **Full Stack Developer** and **Aspiring AI Engineer** completeing a B.Tec
 - Portfolio: [portfolio-dusky-chi-2a6zrmz6z5.vercel.app](https://portfolio-dusky-chi-2a6zrmz6z5.vercel.app/)
 - LinkedIn: [linkedin.com/in/mahendra-seervi](https://www.linkedin.com/in/mahendra-seervi/)
 - GitHub: [github.com/seervs00](https://github.com/seervs00)
+- Codolio: [codolio.com/profile/seervis](https://codolio.com/profile/seervis)
 - Email: [mahendras00b@gmail.com](mailto:mahendras00b@gmail.com)
 - LeetCode: **Add your profile URL here**
 
